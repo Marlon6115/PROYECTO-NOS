@@ -24,7 +24,7 @@ const SwitchComponents = ({ value, notification, data }) => {
       return <CardModalUpdateProfile notification={notification} data={data} />;
 
     default:
-      return null; // O un componente por defecto
+      return null;
   }
 };
 const NavContainer = () => {

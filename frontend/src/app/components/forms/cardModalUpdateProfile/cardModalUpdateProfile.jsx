@@ -61,7 +61,6 @@ export const CardModalUpdateProfile = ({ notification, data }) => {
     }
   };
 
-  // ---------------- ACTUALIZAR CONTRASEÑA ----------------
   const handleSubmit = async (e) => {
     e.preventDefault();
 
@@ -78,7 +77,6 @@ export const CardModalUpdateProfile = ({ notification, data }) => {
     }
 
     try {
-      // Aquí iría la lógica para actualizar la contraseña
 
       notification({
         message: "Contraseña actualizada correctamente",
@@ -135,7 +133,6 @@ export const CardModalUpdateProfile = ({ notification, data }) => {
 
   const handleDeleteAccount = async () => {
     try {
-      // Aquí iría la lógica para eliminar la cuenta
       handleLogOut();
       notification({
         message: "Cuenta eliminada correctamente",

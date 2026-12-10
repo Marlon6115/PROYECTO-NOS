@@ -83,7 +83,7 @@ const registrarUsuario = async (req, res) => {
     }
 
     return res.status(201).json({
-      mensaje: "Usuario registrado correctamente",
+      mensaje: "Solo un paso más, revisa tu correo",
       usuario: {
         id: usuario._id,
         nombre: usuario.nombre,

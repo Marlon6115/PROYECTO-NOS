@@ -1,9 +1,8 @@
-'use server' // <--- Esto es vital. Ejecuta el código solo en el servidor.
+'use server' 
 
-import { getSignedImage } from '@/lib/cloudsinary'; // Tu función original
+import { getSignedImage } from '@/lib/cloudsinary'; 
 
 export async function fetchSignedUrl(publicId) {
-    // Aquí sí podemos usar la librería porque esto corre en Node.js
     const url = getSignedImage(publicId);
     return url;
 }
